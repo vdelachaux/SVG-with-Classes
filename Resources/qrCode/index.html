@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<script src="qrcode.js"></script>
+	<script src="qrcode_UTF8.js"></script>
+	<script>
+		function getQRCodeSVG(text, cellSize, margin, errorCorrectionLevel) {
+			try {
+				var qr = qrcode(0, errorCorrectionLevel);
+				qr.addData(text, "Byte");
+				qr.make();
+				return qr.createSvgTag(cellSize, margin);
+			} catch (error) {
+				return "__QR_ERROR__" + String(error && error.message ? error.message : error);
+			}
+		}
+	</script>
+</head>
+<body></body>
+</html>

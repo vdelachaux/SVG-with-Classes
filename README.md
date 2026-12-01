@@ -10,10 +10,13 @@ After creating and using the [4D SVG component](https://doc.4d.com/4Dv19/4D/19/4
 
 * The `chart` class provides a growing collection of ready-to-use SVG chart types (bar, pie, donut, gauge, sparkline, lollipop, heatmap, radar, waterfall…). More could be done ;-)
 
+* The `qrCode` class encodes UTF-8 text as a standard QR code and loads it as SVG.
+
 For more details on properties and functions, see the class documentation:
 
 * [svg class](Documentation/Classes/svg.md)
 * [chart class](Documentation/Classes/chart.md)
+* [qrCode class](Documentation/Classes/qrCode.md)
 * [color class](Documentation/Classes/color.md)
 * [xml class](Documentation/Classes/xml.md)
 * [font class](Documentation/Classes/font.md)
@@ -82,6 +85,7 @@ SVG-with-Classes/
 │       └── Classes/               Class sources
 │           ├── svg.4dm            SVG creation / manipulation API
 │           ├── chart.4dm          Chart types (bar, pie, donut, radar, waterfall…)
+│           ├── qrCode.4dm         QR code generation as SVG
 │           ├── color.4dm          Color conversions & palettes (RGB/HSL/CSS)
 │           ├── font.4dm           Font helper
 │           ├── point.4dm          2D point helper
@@ -89,6 +93,7 @@ SVG-with-Classes/
 ├── Documentation/
 │   └── Classes/                   Markdown docs (svg, chart, color, xml) + chart illustrations
 ├── Resources/                     Component resources (colors.json, logos…)
+│   └── qrCode/                    Bundled QR generator and offscreen HTML
 ├── Settings/                      Build settings (buildApp, backup)
 └── Test SVG/                      Test project & runnable examples
     └── Project/
