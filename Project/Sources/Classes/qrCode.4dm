@@ -20,26 +20,35 @@ Class constructor($qrText : Text; $options : Object)
 	If ($options.cellSize#Null:C1517)
 		
 		var $cellSize : Real:=Num:C11($options.cellSize)
-		If ($cellSize<1) || ($cellSize#Round:C94($cellSize; 0))
+		If ($cellSize<1)\
+			 || ($cellSize#Round:C94($cellSize; 0))
+			
 			This:C1470._pushError("cellSize must be a positive integer.")
 			This:C1470._configurationValid:=False:C215
+			
 		Else 
+			
 			This:C1470.configuration.cellSize:=$cellSize
 			This:C1470.configuration.margin:=This:C1470.configuration.cellSize*4
+			
 		End if 
 		
 	End if 
 	
 	If ($options.margin#Null:C1517)
 		
-		var $margin : Real:=Num:C11($options.margin)
-		If ($margin<This:C1470.configuration.cellSize*4) || ($margin#Round:C94($margin; 0))
+		var $margin : Integer:=Num:C11($options.margin)
+		If ($margin<This:C1470.configuration.cellSize*4)\
+			 || ($margin#Round:C94($margin; 0))
+			
 			This:C1470._pushError("margin must be an integer of at least four modules.")
 			This:C1470._configurationValid:=False:C215
+			
 		Else 
+			
 			This:C1470.configuration.margin:=$margin
+			
 		End if 
-		
 	End if 
 	
 	If ($options.errorCorrectionLevel#Null:C1517)
@@ -74,8 +83,7 @@ Function generate() : cs:C1710.qrCode
 	This:C1470.newCanvas()
 	This:C1470.result:=""
 	
-	var $templateFile : 4D:C1709.File
-	$templateFile:=File:C1566("/RESOURCES/qrCode/index.html")
+	var $templateFile:=File:C1566("/RESOURCES/qrCode/index.html")
 	
 	If (Not:C34($templateFile.exists))
 		
@@ -86,8 +94,7 @@ Function generate() : cs:C1710.qrCode
 	
 	This:C1470.url:=$templateFile
 	
-	var $svgText : Text
-	$svgText:=WA Run offscreen area:C1727(This:C1470)
+	var $svgText : Text:=WA Run offscreen area:C1727(This:C1470)
 	
 	This:C1470.url:=Null:C1517
 	This:C1470.area:=Null:C1517
@@ -127,3 +134,4 @@ Function onEvent
 			
 			//______________________________________________________
 	End case 
+	

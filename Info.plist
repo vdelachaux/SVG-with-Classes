@@ -5,15 +5,15 @@
     <key>NSHumanReadableCopyright</key>
     <string>©2026</string>
     <key>CFBundleVersion</key>
-    <string>21</string>
+    <string>23</string>
     <key>CFBundleDisplayName</key>
     <string>SVG with classes</string>
     <key>CFBundleShortVersionString</key>
-    <string>21R4</string>
+    <string>21.2</string>
     <key>CFBundleGetInfoString</key>
-    <string>21R4</string>
+    <string>21.2</string>
     <key>CFBundleLongVersionString</key>
-    <string>21R4 (21)</string>
+    <string>21.2 (22)</string>
     <key>CFBundleName</key>
     <string>SVG with Classes</string>
   </dict>

@@ -4,6 +4,10 @@
 <dict>
 	<key>files</key>
 	<dict>
+		<key>Resources/InfoPlist.strings</key>
+		<data>
+		nv0LrGHqjfgR4CdxmLOxrWG0/n0=
+		</data>
 		<key>Resources/Logos/logo.png</key>
 		<data>
 		7pn3gfAKSlnqjaxsonpbVZUCvUE=
@@ -20,7 +24,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			uoLOELWHtQskXJJR8p7Pvbwvf3g=
+			u5tN1LO4A8uhGvAEhViWHOpnFfM=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -33,11 +37,31 @@
 		<data>
 		Ml9HqxEizap2fO6nmSVlBqt4qRQ=
 		</data>
+		<key>Resources/qrCode/LICENSE</key>
+		<data>
+		W4yBs6YIgW3asWQYQVPpgTuDGg0=
+		</data>
+		<key>Resources/qrCode/index.html</key>
+		<data>
+		tN67jR6hbjPxS/kuN0vUcY/5FjQ=
+		</data>
+		<key>Resources/qrCode/qrcode.js</key>
+		<data>
+		6EvkLyRLdHYK2ehEdnDIGMjE9rs=
+		</data>
+		<key>Resources/qrCode/qrcode_UTF8.js</key>
+		<data>
+		zFOEE/mAvdo5ei2SMPqVxHwqPjQ=
+		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
 		<key>Documentation/Classes/chart.md</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			WDYE6hMGIkWM7bLG+PJjMRUQE50=
+			</data>
 			<key>hash2</key>
 			<data>
 			uPEEFsGay6vBHePiQD8gUCTLIX3Sev6uYeWZ7+m3zFo=
@@ -45,6 +69,10 @@
 		</dict>
 		<key>Documentation/Classes/chart/circularGauge.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			keLipKqA+GZhgAxu46uE4fGWqGA=
+			</data>
 			<key>hash2</key>
 			<data>
 			4qsmNps+1+6g1E0uMBV5Sd4qYGPE0aerDbpEoUHkpSI=
@@ -52,6 +80,10 @@
 		</dict>
 		<key>Documentation/Classes/chart/donut.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			VRBEU20+kywFYT2sy5Iheh5X++M=
+			</data>
 			<key>hash2</key>
 			<data>
 			nXvvSqzgPYYCG45r1Bn1t6LaNjk7iXUvV0+6ut0/52g=
@@ -59,6 +91,10 @@
 		</dict>
 		<key>Documentation/Classes/chart/groupedBar.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			0g64AvN17dHKs8KisDvVTCct5p0=
+			</data>
 			<key>hash2</key>
 			<data>
 			rX/8ElVC+2nMZwMmxxpxp6TVw0dPbDV5RYoMrGvdYds=
@@ -66,6 +102,10 @@
 		</dict>
 		<key>Documentation/Classes/chart/heatmap.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			vnyzOgki3dZLCFSeHvClhtDFNO4=
+			</data>
 			<key>hash2</key>
 			<data>
 			peWshynAql7quqgBl7e9917wBBelBtDZ9pI5m01s/nE=
@@ -73,6 +113,10 @@
 		</dict>
 		<key>Documentation/Classes/chart/horizontalBar.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			0g813ETT5uDXsdhudK7GLhpyoyM=
+			</data>
 			<key>hash2</key>
 			<data>
 			Y6WmPifiBvC8iKRMWQJGixVInGtHeXWLTz29SBCfnFI=
@@ -80,6 +124,10 @@
 		</dict>
 		<key>Documentation/Classes/chart/lollipop.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			ZW8jkfuUfnXhfJopEZUwCN8wPxg=
+			</data>
 			<key>hash2</key>
 			<data>
 			ilgicwQrfvDLL2WcfKhb7naeEHpzJsUhmAHM/bA0D0M=
@@ -87,6 +135,10 @@
 		</dict>
 		<key>Documentation/Classes/chart/pie.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			lTjsFij/1hxWlVJYQG07KkayU98=
+			</data>
 			<key>hash2</key>
 			<data>
 			oY2WqaOfVakj3EqLq0Fd9qfA/kh6CxsmQohzVX348B0=
@@ -94,6 +146,10 @@
 		</dict>
 		<key>Documentation/Classes/chart/progressRing-example.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			PsVveFhJCBDY2y7JiLK8bmyvPW4=
+			</data>
 			<key>hash2</key>
 			<data>
 			O/L2mPC/dAzyZRlNxxnCBD3ZKFG2ZcKVFKVykC60PzA=
@@ -101,6 +157,10 @@
 		</dict>
 		<key>Documentation/Classes/chart/radar.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			9DdUUr57/9jGu+cqExZKNDUR16Y=
+			</data>
 			<key>hash2</key>
 			<data>
 			S2CUyObCkibtkgDRzayarJX7wn8LlxCvqBhLL7o/4x4=
@@ -108,6 +168,10 @@
 		</dict>
 		<key>Documentation/Classes/chart/semiDonut.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			6i3G6gnbzASd+DXWkXglx+bHovI=
+			</data>
 			<key>hash2</key>
 			<data>
 			+ujzwESpEKVEwwwRl1fNT3Cptm3xzT/4zthsik6tv90=
@@ -115,6 +179,10 @@
 		</dict>
 		<key>Documentation/Classes/chart/sparkline.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			tRNSLbpCHr5K9L7VOBSzDgV/zwU=
+			</data>
 			<key>hash2</key>
 			<data>
 			mEB/NJX74l60zYHR2JI7uioGb8sORBj8ZIrEOVU1+Oc=
@@ -122,6 +190,10 @@
 		</dict>
 		<key>Documentation/Classes/chart/stackedBars.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			vvKar1vs1ApRHAgc9iMWqjG0+6w=
+			</data>
 			<key>hash2</key>
 			<data>
 			+qrJjJNeIGRPy75fyHqF7YR8OEMoJqMQU4GOUC3sI80=
@@ -129,6 +201,10 @@
 		</dict>
 		<key>Documentation/Classes/chart/verticalBar.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			wk/1JFrJ5T8GegRN/AUI2JaEKgU=
+			</data>
 			<key>hash2</key>
 			<data>
 			kxBU8qPrWPwTjK//dRY1aySxvax/MijR98LBOz22TyM=
@@ -136,6 +212,10 @@
 		</dict>
 		<key>Documentation/Classes/chart/waterfall.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			DilvPLPFPlAfbqs4O7KXBX0szpc=
+			</data>
 			<key>hash2</key>
 			<data>
 			HVwEoAxXjWCrCuX838AASaE+Oie0OMUHXQCFh7MBSjw=
@@ -143,6 +223,10 @@
 		</dict>
 		<key>Documentation/Classes/color.md</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			pZjSnbq5FK6rr+7TehTzMp60kaE=
+			</data>
 			<key>hash2</key>
 			<data>
 			d549DYv5pnSrl5uxv2NMWBsNlqhY1P3ChbKGEgvmsXA=
@@ -150,6 +234,10 @@
 		</dict>
 		<key>Documentation/Classes/font.md</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			hxjzdtMpZKVHWQpQY0mQfj4CtiA=
+			</data>
 			<key>hash2</key>
 			<data>
 			u8Lo848yGjuyNTeZZOS9RRozKbs4BVMshOZ6TRJQPss=
@@ -157,13 +245,32 @@
 		</dict>
 		<key>Documentation/Classes/point.md</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			+kPho45/qK1Inf5bWTFTxeaeDj0=
+			</data>
 			<key>hash2</key>
 			<data>
 			RDmlS2iFUxjyj5WJiVn6z0tnAm4LXfKdmZ78xj09rlQ=
 			</data>
 		</dict>
+		<key>Documentation/Classes/qrCode.md</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			6JOdBeIIv5YlZ32WD74dwv9Uax8=
+			</data>
+			<key>hash2</key>
+			<data>
+			6pOmMOGodt4CzvMrDUC3bs+yFcLvy4NN7ApcFM0yc2g=
+			</data>
+		</dict>
 		<key>Documentation/Classes/svg.md</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			cpdHm3gQ7N8kUIYSLA4qbe/Oars=
+			</data>
 			<key>hash2</key>
 			<data>
 			5Jx1y/2DWdbXRGi9HvFZl3uywUA5//NPPm6PS8DnewU=
@@ -171,6 +278,10 @@
 		</dict>
 		<key>Documentation/Classes/svg_examples.md</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			6hmvjFpHediyOezqyadlgOQmreQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			02hnm4ay/Wz+4JHe8v8TBgS1PydlpW+PCoBC95hcyrU=
@@ -178,6 +289,10 @@
 		</dict>
 		<key>Documentation/Classes/xml.md</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			2hiavrSBSP9FxfHysZ9FLLfwPW8=
+			</data>
 			<key>hash2</key>
 			<data>
 			p19b1HI2YripGPmRQp6aUYgvJn2OBe7jmg9AX2gvZQc=
@@ -185,6 +300,10 @@
 		</dict>
 		<key>Documentation/gallery/mondrian.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			+FzA6n8WEku2SdQwGBhEGOrAeM8=
+			</data>
 			<key>hash2</key>
 			<data>
 			lUYJAnBb2efTzuwMiYGYE6SMeosD73VsRBb34brpAQ0=
@@ -192,6 +311,10 @@
 		</dict>
 		<key>Documentation/gallery/stars.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			F3scU5VpugiFIY7XtIObK52Tj3Q=
+			</data>
 			<key>hash2</key>
 			<data>
 			QZVd2b1SdW+k/ecdH1xk4doHpiD6UR/PyUytP7RnzUg=
@@ -199,6 +322,10 @@
 		</dict>
 		<key>Documentation/svg.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			MmT1/ipRqdbpczd82ot7rOTmW/Y=
+			</data>
 			<key>hash2</key>
 			<data>
 			Q5YpWnXGroJiJo48FcH/BY3gOpVhmKQ0axgWfJFYIY8=
@@ -206,13 +333,32 @@
 		</dict>
 		<key>Libraries/lib4d-arm64.dylib</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			NIQPvgH0YjqqXSsMddymM70to3U=
+			</data>
 			<key>hash2</key>
 			<data>
-			i6lH9pDEpQpgpsREQymEs58t9QE/e6wVUKoMUxMsFY8=
+			Ow7tk0e9jd1zFoADw4GJJWr1PRD0RTLlz2iAFJNpfT4=
+			</data>
+		</dict>
+		<key>Resources/InfoPlist.strings</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			nv0LrGHqjfgR4CdxmLOxrWG0/n0=
+			</data>
+			<key>hash2</key>
+			<data>
+			+8nKtKT3fJePkrRtGUc71Fei+Bn+ic5qcS4UZu1Ajn8=
 			</data>
 		</dict>
 		<key>Resources/Logos/logo.png</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			7pn3gfAKSlnqjaxsonpbVZUCvUE=
+			</data>
 			<key>hash2</key>
 			<data>
 			fegBJ8odkFaEKQqyloQoOqBRVcBdKGzdu4i2A3Kk24E=
@@ -220,6 +366,10 @@
 		</dict>
 		<key>Resources/Logos/logo.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			hMm8NPd+4cPdLaoe/ytcf31NCF8=
+			</data>
 			<key>hash2</key>
 			<data>
 			iRG4xBBrAWOhX7Uxalr6Yjvfcv7CfAILbIzvPz8QSgA=
@@ -227,6 +377,10 @@
 		</dict>
 		<key>Resources/colors.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			OAArGCnRstL0szUgSN4eQ2VMjOY=
+			</data>
 			<key>hash2</key>
 			<data>
 			Ts7cKLjTH115FbrOI833rbCkvt4yQMF4RIDOgpoT028=
@@ -234,15 +388,23 @@
 		</dict>
 		<key>Resources/en.lproj/syntaxEN.json</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			u5tN1LO4A8uhGvAEhViWHOpnFfM=
+			</data>
 			<key>hash2</key>
 			<data>
-			gxSc3+Llm5gf676ohb5xmvK2byjcOzTRrBxhALAtaxY=
+			HXsP5HutXL5geueOQoyKIKz+VZR2pie3yJO3NrbJutM=
 			</data>
 			<key>optional</key>
 			<true/>
 		</dict>
 		<key>Resources/logo 2.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			rI30d8CCODLMmyhxpZo4yz9zwSc=
+			</data>
 			<key>hash2</key>
 			<data>
 			s+0y04CEkeH1x8+ygc2+z5Aahb6Cc/4RoGhGKMaYmUM=
@@ -250,19 +412,67 @@
 		</dict>
 		<key>Resources/logo.svg</key>
 		<dict>
+			<key>hash</key>
+			<data>
+			Ml9HqxEizap2fO6nmSVlBqt4qRQ=
+			</data>
 			<key>hash2</key>
 			<data>
 			/oCw4MnDMPP8z8y9ePkdcx8+eqqPbvQtYI0ppL6YIsc=
+			</data>
+		</dict>
+		<key>Resources/qrCode/LICENSE</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			W4yBs6YIgW3asWQYQVPpgTuDGg0=
+			</data>
+			<key>hash2</key>
+			<data>
+			OoUPpfCBAdtvQGdsJ4bhC9LNX/97Ev/fHgxDTU5J2Qw=
+			</data>
+		</dict>
+		<key>Resources/qrCode/index.html</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			tN67jR6hbjPxS/kuN0vUcY/5FjQ=
+			</data>
+			<key>hash2</key>
+			<data>
+			oIvrAWu5fCKoX3xpotiWC/CdrgtDPQSHd3vsI48H1pQ=
+			</data>
+		</dict>
+		<key>Resources/qrCode/qrcode.js</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			6EvkLyRLdHYK2ehEdnDIGMjE9rs=
+			</data>
+			<key>hash2</key>
+			<data>
+			eeyG+ChWAFsciHkFz8z8++w4Icphx/1alS+qX3ePeRw=
+			</data>
+		</dict>
+		<key>Resources/qrCode/qrcode_UTF8.js</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			zFOEE/mAvdo5ei2SMPqVxHwqPjQ=
+			</data>
+			<key>hash2</key>
+			<data>
+			5SLWQAOzMuKScf3OSZPtOuKTTIlH9BZUvTJN3Pot4wE=
 			</data>
 		</dict>
 		<key>SVG with Classes.4DZ</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			iIavBmY+nu1W1e0qo2LyImxQO/M=
+			4f9LuXW0Ft8ulwZWfzM3busNVVM=
 			</data>
 			<key>requirement</key>
-			<string>identifier "SVG with Classes.4DZ" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = DYRKW64QA9</string>
+			<string>identifier "SVG with Classes.4DZ" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: Vincent de Lachaux (99U8H5L528)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
 		</dict>
 	</dict>
 	<key>rules</key>
