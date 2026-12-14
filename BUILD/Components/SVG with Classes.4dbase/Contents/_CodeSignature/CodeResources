@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/InfoPlist.strings</key>
 		<data>
-		nv0LrGHqjfgR4CdxmLOxrWG0/n0=
+		OT0rb1EKbotBEiaqti8ErU6gklU=
 		</data>
 		<key>Resources/Logos/logo.png</key>
 		<data>
@@ -335,22 +335,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			NIQPvgH0YjqqXSsMddymM70to3U=
+			pi7Agffh7oXKgf2ntVfOiHODgyI=
 			</data>
 			<key>hash2</key>
 			<data>
-			Ow7tk0e9jd1zFoADw4GJJWr1PRD0RTLlz2iAFJNpfT4=
+			DtLSo5roaJpMw8zVOOp14PcbTdvkNUfjDfd3EsGayvc=
 			</data>
 		</dict>
 		<key>Resources/InfoPlist.strings</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			nv0LrGHqjfgR4CdxmLOxrWG0/n0=
+			OT0rb1EKbotBEiaqti8ErU6gklU=
 			</data>
 			<key>hash2</key>
 			<data>
-			+8nKtKT3fJePkrRtGUc71Fei+Bn+ic5qcS4UZu1Ajn8=
+			digfsWk9buTRsJz6tfENo4h3lRj7LkwAFTwNY/7fewU=
 			</data>
 		</dict>
 		<key>Resources/Logos/logo.png</key>
@@ -469,10 +469,10 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			4f9LuXW0Ft8ulwZWfzM3busNVVM=
+			s+O/b3CQxNC3mYQW6zfKSVQIwVw=
 			</data>
 			<key>requirement</key>
-			<string>identifier "SVG with Classes.4DZ" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: Vincent de Lachaux (99U8H5L528)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>
+			<string>identifier "SVG with Classes.4DZ" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = DYRKW64QA9</string>
 		</dict>
 	</dict>
 	<key>rules</key>

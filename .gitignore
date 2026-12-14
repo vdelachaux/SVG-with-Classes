@@ -87,3 +87,4 @@ Test SVG/Components
 **/Sources/Forms/Form[0-9]*
 **/Sources/Forms/Formulaire[0-9]*
 Project/Sources/filters.json
+buildApp.xml
